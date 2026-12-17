@@ -1,0 +1,1 @@
+{"description":"A reusable cold-email subject-line formula with a filled example, written deterministically to /output/entry.txt.","license":"MIT","name":"subject-line-20261217","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
